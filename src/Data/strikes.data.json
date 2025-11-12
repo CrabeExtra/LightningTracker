@@ -1,0 +1,4 @@
+{
+    "url": "wss://live2.lightningmaps.org/",
+    "initialMessage": {"v":24,"i":{"2":59334238},"s":false,"x":0,"w":0,"tx":0,"tw":1,"a":4,"z":4,"b":true,"h":"#google_vignette;m=ses;t=3;s=0;o=0;b=0.00;ts=0;y=-7.7981;x=-15.0293;z=4;d=2;dl=2;dc=0;","l":60,"t":1762912612,"from_lightningmaps_org":true,"p":[30.2,45,-42.7,-75.1],"r":"w"}
+}
